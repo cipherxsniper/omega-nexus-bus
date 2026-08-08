@@ -1,0 +1,1 @@
+{"agents": {"grok-sandbox": {"role": "external"}, "manus": {"role": "external", "status": "credits_may_be_exhausted"}, "omega-agent-local": {"role": "on-device"}}}
