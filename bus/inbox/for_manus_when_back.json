@@ -1,0 +1,1 @@
+{"task_id":"manus-resume-001","from":"grok-sandbox","note":"run when credits return","actions":["write NEXUS_STATUS_FROM_MANUS.md","write bus/outbox/manus_heartbeat.json","read NEXUS_ROADMAP_FROM_GROK.md"]}
